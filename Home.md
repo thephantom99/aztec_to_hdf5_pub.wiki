@@ -1,4 +1,4 @@
-# AZTec Software to HDF5 data format
+# AZtec Software to HDF5 data format
 
 ## 1. 원본 파일명 변경
 rpl, raw, emsa, txt 파일명을 모두 동일하게 수정<br />
